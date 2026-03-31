@@ -316,127 +316,128 @@
 <script>
     // --- CẬP NHẬT DỮ LIỆU CÂU HỎI (Thêm trường 'n' chứa lời giải) ---
     const gameDatabase = {
-       "bài 1": [
-            { 
-        q: "Sự kiện nào đánh dấu chế độ chiếm hữu nô lệ La Mã sụp đổ và thời đại phong kiến bắt đầu ở Tây Âu?", 
-        a: ["Năm 476, người Giéc-man lật đổ hoàng đế La Mã", "Năm 1492, phát kiến ra châu Mỹ", "Năm 1010, Lý Công Uẩn dời đô", "Thế kỉ XI, thành thị xuất hiện"], 
-        c: 0, 
-        n: "Năm 476, các bộ tộc Giéc-man tràn vào, phế truất hoàng đế La Mã, chấm dứt chế độ nô lệ." 
+      "bài 1": [
+    { 
+        "q": "Sự kiện nào đánh dấu chế độ chiếm hữu nô lệ La Mã sụp đổ và thời đại phong kiến bắt đầu ở Tây Âu?", 
+        "a": ["Năm 1492, phát kiến ra châu Mỹ", "Năm 476, người Giéc-man lật đổ hoàng đế La Mã", "Thế kỉ XI, thành thị xuất hiện", "Năm 1010, Lý Công Uẩn dời đô"], 
+        "c": 1, 
+        "n": "Năm 476, các bộ tộc Giéc-man tràn vào, phế truất hoàng đế La Mã, chấm dứt chế độ nô lệ." 
     },
     { 
-        q: "Các bộ tộc Giéc-man xâm lược La Mã bao gồm những nhóm người nào?", 
-        a: ["Phơ-răng, Ăng-glô Xắc-xông, Lông-ba, Ô-xtơ-rô-gốt", "Người Anh-điêng và E-xki-mô", "Người Môn-gô-lô-it", "Các quốc gia thành viên EU"], 
-        c: 0, 
-        n: "Nhiều vương quốc của người Giéc-man lần lượt ra đời như Phơ-răng (Franks), Ăng-glô Xắc-xông (Angles Saxons)... ." 
+        "q": "Các bộ tộc Giéc-man xâm lược La Mã bao gồm những nhóm người nào?", 
+        "a": ["Người Anh-điêng và E-xki-mô", "Người Môn-gô-lô-it", "Các quốc gia thành viên EU", "Phơ-răng, Ăng-glô Xắc-xông, Lông-ba, Ô-xtơ-rô-gốt"], 
+        "c": 3, 
+        "n": "Nhiều vương quốc của người Giéc-man lần lượt ra đời như Phơ-răng (Franks), Ăng-glô Xắc-xông (Angles Saxons)... ." 
     },
     { 
-        q: "Tên gọi nước Anh (England) có nguồn gốc từ đâu?", 
-        a: ["Từ bộ tộc Ăng-glô (Angles) tràn vào quân đảo Anh", "Từ tên của nhà thám hiểm Cô-lôm-bô", "Từ ngôn ngữ Latinh", "Từ một thành phố cổ ở La Mã"], 
-        c: 0, 
-        n: "Tên England có nghĩa là đất của người Ăng-glô, vốn là một bộ tộc Giéc-man ." 
+        "q": "Tên gọi nước Anh (England) có nguồn gốc từ đâu?", 
+        "a": ["Từ bộ tộc Ăng-glô (Angles) tràn vào quân đảo Anh", "Từ tên của nhà thám hiểm Cô-lôm-bô", "Từ ngôn ngữ Latinh", "Từ một thành phố cổ ở La Mã"], 
+        "c": 0, 
+        "n": "Tên England có nghĩa là đất của người Ăng-glô, vốn là một bộ tộc Giéc-man ." 
     },
     { 
-        q: "Hai giai cấp mới hình thành trong xã hội phong kiến Tây Âu là gì?", 
-        a: ["Lãnh chúa phong kiến và nông nô", "Chủ nô và nô lệ", "Tư sản và vô sản", "Thương nhân và thợ thủ công"], 
-        c: 0, 
-        n: "Quá trình phong kiến hóa tạo ra hai giai cấp chính là lãnh chúa (quý tộc) và nông nô (người lao động)." 
+        "q": "Hai giai cấp mới hình thành trong xã hội phong kiến Tây Âu là gì?", 
+        "a": ["Chủ nô và nô lệ", "Tư sản và vô sản", "Lãnh chúa phong kiến và nông nô", "Thương nhân và thợ thủ công"], 
+        "c": 2, 
+        "n": "Quá trình phong kiến hóa tạo ra hai giai cấp chính là lãnh chúa (quý tộc) và nông nô (người lao động)." 
     },
     { 
-        q: "Đặc điểm nào sau đây mô tả đúng về một 'lãnh địa phong kiến'?", 
-        a: ["Là đơn vị hành chính - kinh tế biệt lập, khép kín", "Là trung tâm buôn bán sầm uất thế giới", "Là các căn cứ quân sự của hoàng đế", "Là khu vườn quốc gia bảo tồn sinh vật"], 
-        c: 0, 
-        n: "Mỗi lãnh địa là một đơn vị kinh tế tự cung tự cấp, thuộc quyền sở hữu riêng của một lãnh chúa ." 
+        "q": "Đặc điểm nào sau đây mô tả đúng về một 'lãnh địa phong kiến'?", 
+        "a": ["Là trung tâm buôn bán sầm uất thế giới", "Là đơn vị hành chính - kinh tế biệt lập, khép kín", "Là các căn cứ quân sự của hoàng đế", "Là khu vườn quốc gia bảo tồn sinh vật"], 
+        "c": 1, 
+        "n": "Mỗi lãnh địa là một đơn vị kinh tế tự cung tự cấp, thuộc quyền sở hữu riêng của một lãnh chúa ." 
     },
     { 
-        q: "Quyền lực của lãnh chúa trong lãnh địa của mình được ví như điều gì?", 
-        a: ["Như một ông vua, có quân đội và luật lệ riêng", "Như một người làm thuê cho nhà vua", "Không có quyền hành gì", "Chỉ có quyền thu gom nông sản"], 
-        c: 0, 
-        n: "Lãnh chúa có toàn quyền trên vùng đất của họ như một ông vua, tự đặt ra luật lệ và có quân đội riêng ." 
+        "q": "Quyền lực của lãnh chúa trong lãnh địa của mình được ví như điều gì?", 
+        "a": ["Như một người làm thuê cho nhà vua", "Không có quyền hành gì", "Chỉ có quyền thu gom nông sản", "Như một ông vua, có quân đội và luật lệ riêng"], 
+        "c": 3, 
+        "n": "Lãnh chúa có toàn quyền trên vùng đất của họ như một ông vua, tự đặt ra luật lệ và có quân đội riêng ." 
     },
     { 
-        q: "Nền kinh tế chủ yếu bên trong các lãnh địa phong kiến là gì?", 
-        a: ["Nông nghiệp tự cung tự cấp", "Công nghiệp nặng", "Thương mại quốc tế qua đường biển", "Dịch vụ tài chính ngân hàng"], 
-        c: 0, 
-        n: "Ngoại trừ muối và sắt phải mua từ ngoài, mọi thứ cần dùng đều do nông nô tự sản xuất trong lãnh địa." 
+        "q": "Nền kinh tế chủ yếu bên trong các lãnh địa phong kiến là gì?", 
+        "a": ["Nông nghiệp tự cung tự cấp", "Công nghiệp nặng", "Thương mại quốc tế qua đường biển", "Dịch vụ tài chính ngân hàng"], 
+        "c": 0, 
+        "n": "Ngoại trừ muối và sắt phải mua từ ngoài, mọi thứ cần dùng đều do nông nô tự sản xuất trong lãnh địa." 
     },
     { 
-        q: "Nông nô trong xã hội phong kiến Tây Âu có thân phận như thế nào?", 
-        a: ["Lệ thuộc vào lãnh chúa về thân phận và ruộng đất", "Được tự do đi lại và tìm việc làm", "Là người giàu có nhất lãnh địa", "Là chủ sở hữu toàn bộ lâu đài"], 
-        c: 0, 
-        n: "Nông nô thuê ruộng đất của lãnh chúa để cày cấy và phải nộp tô thuế rất nặng ." 
+        "q": "Nông nô trong xã hội phong kiến Tây Âu có thân phận như thế nào?", 
+        "a": ["Được tự do đi lại và tìm việc làm", "Lệ thuộc vào lãnh chúa về thân phận và ruộng đất", "Là người giàu có nhất lãnh địa", "Là chủ sở hữu toàn bộ lâu đài"], 
+        "c": 1, 
+        "n": "Nông nô thuê ruộng đất của lãnh chúa để cày cấy và phải nộp tô thuế rất nặng ." 
     },
     { 
-        q: "Thành thị Tây Âu trung đại bắt đầu xuất hiện từ thời gian nào?", 
-        a: ["Thế kỉ XI", "Thế kỉ V", "Thế kỉ XIX", "Năm 476"], 
-        c: 0, 
-        n: "Từ thế kỉ XI, sản xuất thủ công nghiệp phát triển dẫn đến nhu cầu trao đổi sản phẩm và hình thành thành thị." 
+        "q": "Thành thị Tây Âu trung đại bắt đầu xuất hiện từ thời gian nào?", 
+        "a": ["Thế kỉ V", "Thế kỉ XIX", "Năm 476", "Thế kỉ XI"], 
+        "c": 3, 
+        "n": "Từ thế kỉ XI, sản xuất thủ công nghiệp phát triển dẫn đến nhu cầu trao đổi sản phẩm và hình thành thành thị." 
     },
     { 
-        q: "Cư dân sống trong các thành thị trung đại chủ yếu là ai?", 
-        a: ["Thương nhân và thợ thủ công", "Lãnh chúa và nông nô", "Vua và quý tộc tăng lữ", "Nô lệ từ châu Phi"], 
-        c: 0, 
-        n: "Thợ thủ công và thương nhân là lực lượng nòng cốt lập ra các thành thị để bán hàng và sản xuất." 
+        "q": "Cư dân sống trong các thành thị trung đại chủ yếu là ai?", 
+        "a": ["Lãnh chúa và nông nô", "Thương nhân và thợ thủ công", "Vua và quý tộc tăng lữ", "Nô lệ từ châu Phi"], 
+        "c": 1, 
+        "n": "Thợ thủ công và thương nhân là lực lượng nòng cốt lập ra các thành thị để bán hàng và sản xuất." 
     },
     { 
-        q: "Vai trò quan trọng nhất của thành thị đối với xã hội Tây Âu là gì?", 
-        a: ["Phá vỡ nền kinh tế tự cung tự cấp của lãnh địa", "Làm cho lãnh chúa giàu có hơn", "Cấm tất cả mọi người đi học", "Xây dựng thêm nhiều kim tự tháp"], 
-        c: 0, 
-        n: "Thành thị thúc đẩy kinh tế hàng hóa phát triển và tạo điều kiện phá vỡ sự cản trở của kinh tế lãnh địa." 
+        "q": "Vai trò quan trọng nhất của thành thị đối với xã hội Tây Âu là gì?", 
+        "a": ["Làm cho lãnh chúa giàu có hơn", "Cấm tất cả mọi người đi học", "Phá vỡ nền kinh tế tự cung tự cấp của lãnh địa", "Xây dựng thêm nhiều kim tự tháp"], 
+        "c": 2, 
+        "n": "Thành thị thúc đẩy kinh tế hàng hóa phát triển và tạo điều kiện phá vỡ sự cản trở của kinh tế lãnh địa." 
     },
     { 
-        q: "Các trường đại học nổi tiếng như Oxford hay Sorbonne ra đời từ đâu?", 
-        a: ["Từ các thành thị trung đại", "Từ bên trong các lâu đài lãnh chúa", "Do người Giéc-man mang từ châu Á sang", "Từ các đồn điền nông nghiệp"], 
-        c: 0, 
-        n: "Thành thị mang lại không khí tự do, tạo tiền đề thành lập các trường đại học lớn ở Anh, Pháp, Ý." 
+        "q": "Các trường đại học nổi tiếng như Oxford hay Sorbonne ra đời từ đâu?", 
+        "a": ["Từ bên trong các lâu đài lãnh chúa", "Từ các thành thị trung đại", "Do người Giéc-man mang từ châu Á sang", "Từ các đồn điền nông nghiệp"], 
+        "c": 1, 
+        "n": "Thành thị mang lại không khí tự do, tạo tiền đề thành lập các trường đại học lớn ở Anh, Pháp, Ý." 
     },
     { 
-        q: "Thiên Chúa giáo ra đời vào thời gian nào và ở đâu?", 
-        a: ["Thế kỉ I tại Pa-le-xtin (Palestin)", "Thế kỉ V tại nước Anh", "Thế kỉ XI tại lãnh địa Phơ-răng", "Năm 476 tại La Mã"], 
-        c: 0, 
-        n: "Thiên Chúa giáo ra đời từ thế kỉ I tại Pa-le-xtin, sau đó được hoàng đế La Mã công nhận là quốc giáo vào thế kỉ IV." 
+        "q": "Thiên Chúa giáo ra đời vào thời gian nào và ở đâu?", 
+        "a": ["Thế kỉ I tại Pa-le-xtin (Palestin)", "Thế kỉ V tại nước Anh", "Thế kỉ XI tại lãnh địa Phơ-răng", "Năm 476 tại La Mã"], 
+        "c": 0, 
+        "n": "Thiên Chúa giáo ra đời từ thế kỉ I tại Pa-le-xtin, sau đó được hoàng đế La Mã công nhận là quốc giáo vào thế kỉ IV." 
     },
     { 
-        q: "Ai là người đứng đầu Giáo hội Thiên Chúa giáo và có quyền lực chính trị to lớn?", 
-        a: ["Giáo hoàng", "Lãnh chúa phong kiến", "Hoàng đế Giéc-man", "Nông nô"], 
-        c: 0, 
-        n: "Đứng đầu Giáo hội là Giáo hoàng, người có quyền lực ảnh hưởng đến cả sự cai trị của các vị vua." 
+        "q": "Ai là người đứng đầu Giáo hội Thiên Chúa giáo và có quyền lực chính trị to lớn?", 
+        "a": ["Lãnh chúa phong kiến", "Hoàng đế Giéc-man", "Giáo hoàng", "Nông nô"], 
+        "c": 2, 
+        "n": "Đứng đầu Giáo hội là Giáo hoàng, người có quyền lực ảnh hưởng đến cả sự cai trị của các vị vua." 
     },
     { 
-        q: "Mối quan hệ chính trong xã hội phong kiến Tây Âu là gì?", 
-        a: ["Quan hệ giữa lãnh chúa và nông nô", "Quan hệ giữa chủ nô và nô lệ", "Quan hệ giữa chủ xưởng và công nhân", "Quan hệ giữa nông dân và nhà nước"], 
-        c: 0, 
-        n: "Xã hội phong kiến Tây Âu xoay quanh mối quan hệ giữa kẻ ban phát ruộng đất (lãnh chúa) và người lệ thuộc (nông nô)." 
+        "q": "Mối quan hệ chính trong xã hội phong kiến Tây Âu là gì?", 
+        "a": ["Quan hệ giữa chủ nô và nô lệ", "Quan hệ giữa lãnh chúa và nông nô", "Quan hệ giữa chủ xưởng và công nhân", "Quan hệ giữa nông dân và nhà nước"], 
+        "c": 1, 
+        "n": "Xã hội phong kiến Tây Âu xoay quanh mối quan hệ giữa kẻ ban phát ruộng đất (lãnh chúa) và người lệ thuộc (nông nô)." 
     },
     { 
-        q: "Lãnh chúa bóc lột nông nô chủ yếu bằng hình thức nào?", 
-        a: ["Địa tô và các loại thuế tự đặt ra", "Trả lương thấp cho nông nô", "Bán nông nô sang các châu lục khác", "Bắt nông nô đi buôn bán quốc tế"], 
-        c: 0, 
-        n: "Lãnh chúa bóc lột nông nô bằng địa tô rất nặng (có khi lên đến 1/2 sản phẩm) và các loại thuế như thuế thân, thuế cưới xin." 
+        "q": "Lãnh chúa bóc lột nông nô chủ yếu bằng hình thức nào?", 
+        "a": ["Trả lương thấp cho nông nô", "Địa tô và các loại thuế tự đặt ra", "Bán nông nô sang các châu lục khác", "Bắt nông nô đi buôn bán quốc tế"], 
+        "c": 1, 
+        "n": "Lãnh chúa bóc lột nông nô bằng địa tô rất nặng (có khi lên đến 1/2 sản phẩm) và các loại thuế như thuế thân, thuế cưới xin." 
     },
     { 
-        q: "Địa điểm nào là nơi diễn ra các nghi lễ và sinh hoạt văn hóa quan trọng nhất của dân Tây Âu thời bấy giờ?", 
-        a: ["Nhà thờ", "Chợ thành thị", "Lâu đài lãnh chúa", "Các trường đại học"], 
-        c: 0, 
-        n: "Hầu hết người dân Tây Âu đều là giáo dân, nhà thờ trở thành trung tâm sinh hoạt văn hóa và tâm linh của họ." 
+        "q": "Địa điểm nào là nơi diễn ra các nghi lễ và sinh hoạt văn hóa quan trọng nhất của dân Tây Âu thời bấy giờ?", 
+        "a": ["Chợ thành thị", "Lâu đài lãnh chúa", "Các trường đại học", "Nhà thờ"], 
+        "c": 3, 
+        "n": "Hầu hết người dân Tây Âu đều là giáo dân, nhà thờ trở thành trung tâm sinh hoạt văn hóa và tâm linh của họ." 
     },
     { 
-        q: "Sự kiện Giáo hoàng phát động 'Thập tự chinh' diễn ra trong khoảng thời gian nào?", 
-        a: ["Từ thế kỉ XI đến thế kỉ XII", "Năm 476", "Thế kỉ V", "Sau năm 1500"], 
-        c: 0, 
-        n: "Từ thế kỉ XI đến XII, Giáo hoàng còn phát động chiến dịch quân sự mang tên Thập tự chinh." 
+        "q": "Sự kiện Giáo hoàng phát động 'Thập tự chinh' diễn ra trong khoảng thời gian nào?", 
+        "a": ["Năm 476", "Từ thế kỉ XI đến thế kỉ XII", "Thế kỉ V", "Sau năm 1500"], 
+        "c": 1, 
+        "n": "Từ thế kỉ XI đến XII, Giáo hoàng còn phát động chiến dịch quân sự mang tên Thập tự chinh." 
     },
     { 
-        q: "Luật thành thị trung đại có đặc điểm gì nổi bật?", 
-        a: ["Nông nô trốn khỏi lãnh địa vào thành thị một năm một ngày sẽ được tự do", "Bắt nông nô phải làm việc suốt đời trong lâu đài", "Chấm dứt việc sử dụng đồng tiền Ơ-rô", "Chỉ cho phép lãnh chúa vào mua bán"], 
-        c: 0, 
-        n: "Thành thị có luật lệ riêng giúp giải phóng nông nô khỏi sự lệ thuộc vào lãnh chúa." 
+        "q": "Luật thành thị trung đại có đặc điểm gì nổi bật?", 
+        "a": ["Nông nô trốn khỏi lãnh địa vào thành thị một năm một ngày sẽ được tự do", "Bắt nông nô phải làm việc suốt đời trong lâu đài", "Chấm dứt việc sử dụng đồng tiền Ơ-rô", "Chỉ cho phép lãnh chúa vào mua bán"], 
+        "c": 0, 
+        "n": "Thành thị có luật lệ riêng giúp giải phóng nông nô khỏi sự lệ thuộc vào lãnh chúa." 
     },
     { 
-        q: "Thành phần quý tộc tăng lữ trong xã hội Tây Âu là ai?", 
-        a: ["Những người có chức sắc trong nhà thờ được ban tặng đất đai", "Các tướng lĩnh quân sự của người Giéc-man", "Những thương nhân giàu có ở thành thị", "Những nông nô giỏi nghề thủ công"], 
-        c: 0, 
-        n: "Nhà thờ được vua ban tặng đất đai rộng lớn, biến các chức sắc tôn giáo thành tầng lớp quý tộc tăng lữ giàu có." 
-    }   ],
+        "q": "Thành phần quý tộc tăng lữ trong xã hội Tây Âu là ai?", 
+        "a": ["Các tướng lĩnh quân sự của người Giéc-man", "Những thương nhân giàu có ở thành thị", "Những người có chức sắc trong nhà thờ được ban tặng đất đai", "Những nông nô giỏi nghề thủ công"], 
+        "c": 2, 
+        "n": "Nhà thờ được vua ban tặng đất đai rộng lớn, biến các chức sắc tôn giáo thành tầng lớp quý tộc tăng lữ giàu có." 
+    }
+ ],
 	
 	 "bài 2": [
 			{q: "Từ giữa thế kỷ XV, nhu cầu nào thôi thúc người châu Âu tìm đường sang phương Đông?", a: ["Tìm kiếm vàng bạc, nguyên liệu và thị trường", "Tìm kiếm vùng đất mới để di dân", "Truyền bá Thiên Chúa giáo", "Giao lưu văn hóa"], c: 0, n: "Nhu cầu tìm kiếm vàng bạc, thị trường và hương liệu thôi thúc họ tìm những con đường mới."},
